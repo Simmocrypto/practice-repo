@@ -18,3 +18,8 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+
+
+def square(n):
+    """Return the square of a number."""
+    return n * n
